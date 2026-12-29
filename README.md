@@ -33,8 +33,9 @@ so their samples merge into one comparable dataset:
 | **[wireless-scope](https://github.com/b-3llum/wireless-scope)** *(this repo)* | Rust core (`ws-core`) + egui GUI; live serial (Cardputer), probe engine, 2D/3D/graph/RAIM views | `mac` |
 | [wireless-scope-mac](https://github.com/b-3llum/wireless-scope-mac) | Native macOS / SwiftUI; CoreWLAN live readout (real RSSI/channel/band with no permission) | `mac-swift` |
 | [wifi-sentinel-android](https://github.com/b-3llum/wifi-sentinel-android) | Kotlin / Compose; unrooted phone (the real target) | `android` |
+| [pocket-claude](https://github.com/b-3llum/pocket-claude) | M5 Cardputer firmware — companion device read over USB serial; also an on-device Claude chat client | — |
 
-Schema and rules are kept in lockstep across the three (same snake_case JSON keys, enum
+Schema and rules are kept in lockstep across the three detectors (same snake_case JSON keys, enum
 wire values, and rule codes/weights/thresholds) so a verdict is identical whatever
 collector produced the sample. Detection-only across the suite: no deauth, no
 beacon/rogue-AP transmission.
