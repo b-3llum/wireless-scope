@@ -1,0 +1,12 @@
+[package]
+name = "ws-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure, testable core for client-side rogue-AP / evil-twin detection: feature schema, hybrid decision rule, and a RAIM position-consistency test with a provable false-alarm bound."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"

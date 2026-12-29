@@ -1,0 +1,18 @@
+[package]
+name = "wireless-scope"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Mac GUI for client-side Wi-Fi rogue-AP detection research (UReCA)"
+
+[[bin]]
+name = "wireless-scope"
+path = "src/main.rs"
+
+[dependencies]
+ws-core = { path = "../ws-core" }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+egui_extras = "0.38"
+serialport = "4.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
