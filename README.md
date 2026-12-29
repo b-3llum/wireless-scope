@@ -1,5 +1,7 @@
 # Wireless Scope (Rust core + egui GUI)
 
+> Part of the [**Wireless Scope suite**](https://github.com/b-3llum/wireless-scope-suite).
+
 The reference implementation of the detection suite: a pure Rust detection core
 (`ws-core`) and a desktop GUI (`app`, egui/eframe) for live collection and analysis.
 
